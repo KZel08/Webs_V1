@@ -1,0 +1,26 @@
+# Dependencies & environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+target/
+build/
+dist/
+.astro/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets & keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS & editor files
+.history/
+node_modules/
+Thumbs.db
+.DS_Store
+.vscode/
